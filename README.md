@@ -4,6 +4,8 @@
   <img src="https://cdn-uploads.huggingface.co/production/uploads/628f7a71dd993507cfcbe587/Cu1aMZmUblgXlrZiAaEQw.png" alt="ChatGPT Image" width="400"/>
 </p>
 
+Visit them here : [Awesome Arabic Chatgpt Prompts](https://omarnj-lab.github.io/awesome_chatgpt_prompts_ar/)
+
 
 ## 📝 Overview
 - This repository contains a collection of **Arabic prompts** designed for use with AI language models (such as ChatGPT).  
