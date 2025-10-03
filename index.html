@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>awesome_prompts.ar — Arabic Prompts Directory</title>
+  <meta name="description" content="A curated Arabic prompts directory. Search, filter, and copy prompts easily." />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/style.css" />
+
+  <!-- Fonts (optional, swap if blocked) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- PapaParse to load CSV -->
+  <script defer src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <!-- App -->
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__brand">
+      <div class="logo-dot"></div>
+      <h1>awesome_prompts.ar</h1>
+    </div>
+    <p class="tagline">The First Arabic Prompts Directory</p>
+
+    <div class="chips">
+      <span class="chip">ChatGPT</span>
+      <span class="chip">Claude</span>
+      <span class="chip">Gemini</span>
+      <span class="chip">Llama</span>
+      <span class="chip">Mistral</span>
+      <span class="chip">Arabic</span>
+    </div>
+
+    <div class="toolbar">
+      <input id="q" class="search" type="search" placeholder="ابحث بالعنوان أو النص…" />
+      <select id="lang" class="select">
+        <option value="auto">Language: Auto</option>
+        <option value="ar">Arabic</option>
+        <option value="en">English</option>
+        <option value="both">Arabic + English</option>
+      </select>
+      <button id="toggleDir" class="btn btn-outline" title="Toggle LTR/RTL">↔︎ اتجاه</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="stats" class="stats"></section>
+
+    <section id="cards" class="grid"></section>
+
+    <nav class="pager">
+      <button id="prev" class="btn" disabled>السابق</button>
+      <span id="pageInfo"></span>
+      <button id="next" class="btn" disabled>التالي</button>
+    </nav>
+  </main>
+
+  <template id="card-tpl">
+    <article class="card">
+      <div class="card__header">
+        <span class="badge" data-badge></span>
+        <button class="btn btn-copy" data-copy title="Copy Prompt">📋 نسخ</button>
+      </div>
+      <h3 class="card__title" data-title></h3>
+      <p class="card__meta" data-meta></p>
+      <details class="card__body">
+        <summary>نص البرومبت</summary>
+        <pre class="code" data-prompt></pre>
+      </details>
+    </article>
+  </template>
+
+  <footer class="footer">
+    <p>
+      © <span id="year"></span> Omartificial-Intelligence-Space —
+      Adapted from <a href="https://github.com/f/awesome-chatgpt-prompts" target="_blank" rel="noopener">f/awesome-chatgpt-prompts</a>.
+    </p>
+  </footer>
+</body>
+</html>
